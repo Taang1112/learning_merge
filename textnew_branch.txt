@@ -1,1 +1,2 @@
 this text for newbranch
+this for error conflict
